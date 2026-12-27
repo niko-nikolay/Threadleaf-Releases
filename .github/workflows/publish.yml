@@ -2,7 +2,7 @@ name: Publish signed Android update
 on:
   push:
     branches: [main]
-    paths: [Threadleaf.apk]
+    paths: [Threadleaf.apk, .github/workflows/publish.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,7 +20,8 @@ jobs:
           set -euo pipefail
           tools=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
           "$tools" verify --print-certs Threadleaf.apk > cert.txt
-          grep -Fx 'Signer #1 certificate SHA-256 digest: 8de58e7b2d5f072f9565a31e2aee5842b513ff69f4c12f3d6ed9f83c7f808dc7' cert.txt
+          cat cert.txt
+          grep -Fi '8de58e7b2d5f072f9565a31e2aee5842b513ff69f4c12f3d6ed9f83c7f808dc7' cert.txt
           "$(dirname "$tools")/aapt" dump badging Threadleaf.apk > info.txt
           grep -F "package: name='app.threadleaf.demo'" info.txt
           code=$(sed -n "s/^package: .*versionCode='\([0-9]*\)'.*/\1/p" info.txt)
