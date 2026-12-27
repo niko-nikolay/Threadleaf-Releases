@@ -1,3 +1,3 @@
-Threadleaf 0.4.2 introduces an adaptive Android launcher icon with a mint leaf on evergreen and support for themed icons.
+Threadleaf 0.4.3 adds a badge for available updates, compact top and bottom bars, and tappable day arrows. Tap a date for a short transition to its timeline and automatic scrolling to the first timed event when there are no all-day events. Cached content remains visible while startup sync is deferred.
 
 The corresponding AGPLv3 source archive accompanies the APK.
