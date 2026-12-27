@@ -1,1 +1,1 @@
-Installs Threadleaf 0.3.0. Connect a Google test account for Gmail and Calendar. Optionally add nine test emails and three private events. The v0.2.2 tag lets the original updater recognize build 2.
+Threadleaf 0.3.1 brings a month calendar with event titles and day details, with Google sync covering two years in each direction. Tap an email bubble to open formatted HTML or plain text. Sync your Google account to refresh older messages and calendar entries. Remote images remain blocked.
