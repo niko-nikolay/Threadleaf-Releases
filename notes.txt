@@ -1,3 +1,3 @@
-Threadleaf 0.4.0 preview. Friends with Gmail invitations, Signal-encrypted sharing over embedded Syncthing, encrypted on-device content, and corrected update labels. Both users need Google test access. Use test data only. The optional invitation greeting is ordinary email.
+Threadleaf 0.4.1 adds a menu on every main screen for updates, Gmail, Google Calendar, and friends. Scroll vertically through months, tap a date to open its agenda, and swipe sideways to move one day at a time. Dated arrows show the neighboring days. The day view has a 24-hour timeline and tappable event details. Weekends are shaded. Use Color on an event to set its color on this device.
 
-Corresponding source is included as Threadleaf-source.zip under AGPLv3. libsignal source https://github.com/signalapp/libsignal/tree/v0.110.0 and Syncthing source https://github.com/syncthing/syncthing/tree/4c7658921531133bfcb7f73679bf4263555d5332
+The corresponding AGPLv3 source archive accompanies the APK.
