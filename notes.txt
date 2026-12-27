@@ -1,3 +1,5 @@
-Threadleaf 0.4.3 adds a badge for available updates, compact top and bottom bars, and tappable day arrows. Tap a date for a short transition to its timeline and automatic scrolling to the first timed event when there are no all-day events. Cached content remains visible while startup sync is deferred.
+Threadleaf 0.4.4 adds smaller downloads for compatible phones. This first update still uses the universal APK on older versions of Threadleaf.
+
+Opening a calendar day now animates only the last hour before the first timed event. Threadleaf retains its loaded workspace when Android recreates the screen and uses an evergreen launch background. Recents still hides private content.
 
 The corresponding AGPLv3 source archive accompanies the APK.

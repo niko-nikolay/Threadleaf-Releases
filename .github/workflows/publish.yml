@@ -29,6 +29,15 @@ jobs:
           test -n "$version"
           test "$code" -gt 1
           assets=(Threadleaf.apk)
+          for abi in arm64-v8a armeabi-v7a x86_64 x86; do
+            apk="Threadleaf-$abi.apk"
+            "$tools" verify --print-certs "$apk" > asset-cert.txt
+            cmp cert.txt asset-cert.txt
+            "$(dirname "$tools")/aapt" dump badging "$apk" > asset-info.txt
+            grep -Fx "$(head -1 info.txt)" asset-info.txt
+            grep -Fx "native-code: '$abi'" asset-info.txt
+            assets+=("$apk")
+          done
           if (( code >= 4 )); then
             test -s Threadleaf-source.zip
             unzip -tq Threadleaf-source.zip
