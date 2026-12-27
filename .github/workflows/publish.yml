@@ -28,4 +28,10 @@ jobs:
           version=$(sed -n "s/^package: .*versionName='\([0-9.]*\)'.*/\1/p" info.txt)
           test -n "$version"
           test "$code" -gt 1
-          gh release create "v0.2.$code" Threadleaf.apk --target "$GITHUB_SHA" --title "Threadleaf $version (build $code)" --notes-file notes.txt --latest
+          assets=(Threadleaf.apk)
+          if (( code >= 4 )); then
+            test -s Threadleaf-source.zip
+            unzip -tq Threadleaf-source.zip
+            assets+=(Threadleaf-source.zip)
+          fi
+          gh release create "v0.2.$code" "${assets[@]}" --target "$GITHUB_SHA" --title "Threadleaf $version (build $code)" --notes-file notes.txt --latest
