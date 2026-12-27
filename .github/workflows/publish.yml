@@ -1,0 +1,30 @@
+name: Publish signed Android update
+on:
+  push:
+    branches: [main]
+    paths: [Threadleaf.apk]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify Android signature and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tools=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          "$tools" verify --print-certs Threadleaf.apk > cert.txt
+          grep -Fx 'Signer #1 certificate SHA-256 digest: 8de58e7b2d5f072f9565a31e2aee5842b513ff69f4c12f3d6ed9f83c7f808dc7' cert.txt
+          "$(dirname "$tools")/aapt" dump badging Threadleaf.apk > info.txt
+          grep -F "package: name='app.threadleaf.demo'" info.txt
+          code=$(sed -n "s/^package: .*versionCode='\([0-9]*\)'.*/\1/p" info.txt)
+          version=$(sed -n "s/^package: .*versionName='\([0-9.]*\)'.*/\1/p" info.txt)
+          test -n "$version"
+          test "$code" -gt 1
+          gh release create "v0.2.$code" Threadleaf.apk --target "$GITHUB_SHA" --title "Threadleaf $version (build $code)" --notes-file notes.txt --latest
