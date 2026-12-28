@@ -44,5 +44,14 @@ jobs:
             assets+=(Threadleaf-source.zip)
           fi
           shopt -s nullglob
-          assets+=(Threadleaf-*-from-*.tlp.gz)
+          assets+=(Threadleaf*-from-*.tlp.gz)
+          if gh release view "v0.2.$code" > /dev/null 2>&1; then
+            published=$(gh release view "v0.2.$code" --json assets --jq '.assets[].name')
+            for asset in "${assets[@]}"; do
+              if ! grep -Fxq "$asset" <<< "$published"; then
+                gh release upload "v0.2.$code" "$asset"
+              fi
+            done
+            exit 0
+          fi
           gh release create "v0.2.$code" "${assets[@]}" --target "$GITHUB_SHA" --title "Threadleaf $version (build $code)" --notes-file notes.txt --latest
