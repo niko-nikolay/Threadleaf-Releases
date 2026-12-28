@@ -1,7 +1,5 @@
-Threadleaf 0.6.0 brings refined light and dark palettes. Choose System, Light, or Dark under ☰ → Appearance.
+Threadleaf 0.6.1 removes the inbox card backgrounds and shows Today or Yesterday alongside the time for recent messages.
 
-Calendar events open ready to edit, with a destination field and color swatch. Notes have an editing ribbon and inline content. The reply composer stays above the keyboard. Android receives an evergreen Recents background.
+Recents previews show the app’s last screen, including any visible private content. The note editor keeps Text, Checklist, Image, Email, and Event tools visible under the note.
 
-Incremental downloads can reconstruct the next signed APK from an exact matching installed version. Full APKs remain available. This update installs the patch-capable updater.
-
-The corresponding AGPLv3 source archive accompanies the APK.
+Incremental downloads are available for matching 0.6.0 installations. The corresponding AGPLv3 source archive accompanies the APK.
