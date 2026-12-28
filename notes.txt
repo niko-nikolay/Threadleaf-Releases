@@ -1,5 +1,7 @@
-Threadleaf 0.6.1 removes the inbox card backgrounds and shows Today or Yesterday alongside the time for recent messages.
+Threadleaf 0.7.0 adds CalDAV collections and server-supported calendar sharing, ICS import and export, and calendar invitations and replies by email.
 
-Recents previews show the app’s last screen, including any visible private content. The note editor keeps Text, Checklist, Image, Email, and Event tools visible under the note.
+Tap an hour in the day view to create an appointment in the side pane. Editable calendars synced into Android can be updated in Threadleaf. CalDAV writes use the server's permissions and check for conflicting changes.
 
-Incremental downloads are available for matching 0.6.0 installations. The corresponding AGPLv3 source archive accompanies the APK.
+Friends now opens on the contact list. Open a verified friend to share a note, appointment, email, or connected CalDAV calendar. Shared notes and appointments synchronize changes to their shared copies.
+
+The corresponding AGPLv3 source archive accompanies the APK.
