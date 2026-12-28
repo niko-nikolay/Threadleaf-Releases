@@ -1,5 +1,7 @@
-Threadleaf 0.5.1 keeps the daily calendar timeline visible and scrollable alongside the selected event. Edit local events, or grant Google Calendar write access to change the title, date, start time, and description of Google events. Google event duration and location is preserved.
+Threadleaf 0.6.0 brings refined light and dark palettes. Choose System, Light, or Dark under ☰ → Appearance.
 
-This release also adds editable notes with text sections, checklists, images, and email and calendar links, plus a conversation reply composer.
+Calendar events open ready to edit, with a destination field and color swatch. Notes have an editing ribbon and inline content. The reply composer stays above the keyboard. Android receives an evergreen Recents background.
+
+Incremental downloads can reconstruct the next signed APK from an exact matching installed version. Full APKs remain available. This update installs the patch-capable updater.
 
 The corresponding AGPLv3 source archive accompanies the APK.
