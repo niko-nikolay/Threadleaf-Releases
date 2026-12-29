@@ -1,5 +1,7 @@
-Threadleaf 0.7.1 previews appointments on the day timeline. Drag the end handle to adjust a timed appointment in 15-minute steps, or type the exact duration before saving.
+Threadleaf 0.7.2 brings quieter press highlights and a side slide when opening conversations and original emails.
 
-Tap a note to edit it. The editing ribbon stays above the keyboard. Replies have a larger writing area, a compact recipient row and smoother keyboard transitions. Mail and calendar selections briefly highlight before opening.
+Tap a date to expand the day from its calendar cell. Back and Month reverse the transition. The top bar tracks the month as you scroll.
+
+Each hour now has a fixed height of 26 dp. The 24-hour timeline takes 624 dp on every screen. Scroll sideways through appointments that start in the same hour.
 
 The corresponding AGPLv3 source archive accompanies the APK.
