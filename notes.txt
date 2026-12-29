@@ -1,7 +1,5 @@
-Threadleaf 0.8.0 adds multiple Gmail and IMAP accounts, provider folders, and a new mail composer. Replies start from the receiving account. Select From to change the sender.
+Threadleaf 0.8.1 puts accounts, folders and settings in a left-side drawer. Tap outside to close it. Update and Install buttons show when a release is available or ready.
 
-Use the magnifying glass to search mail, events, or notes together. Offline is the default. Choose Include online and press Search to query connected services. Folders show up to 25 recent messages. Online mail search returns up to 25 Gmail or 50 IMAP matches per account. Google Calendar covers the synced two-year window in each direction.
-
-New checklist items and text blocks receive the cursor. Update downloads can run in the background, pause and resume. A check mark in the menu indicates a verified download ready to install.
+Colorful avatars identify contacts. Messages are grouped by recipient within each account, with the newest at the bottom. Tap the subject list to jump between email chains, or scroll up to load older messages.
 
 The corresponding AGPLv3 source archive accompanies the APK.
