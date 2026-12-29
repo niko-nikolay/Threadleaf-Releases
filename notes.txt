@@ -1,7 +1,7 @@
-Threadleaf 0.7.2 brings quieter press highlights and a side slide when opening conversations and original emails.
+Threadleaf 0.8.0 adds multiple Gmail and IMAP accounts, provider folders, and a new mail composer. Replies start from the receiving account. Select From to change the sender.
 
-Tap a date to expand the day from its calendar cell. Back and Month reverse the transition. The top bar tracks the month as you scroll.
+Use the magnifying glass to search mail, events, or notes together. Offline is the default. Choose Include online and press Search to query connected services. Folders show up to 25 recent messages. Online mail search returns up to 25 Gmail or 50 IMAP matches per account. Google Calendar covers the synced two-year window in each direction.
 
-Each hour now has a fixed height of 26 dp. The 24-hour timeline takes 624 dp on every screen. Scroll sideways through appointments that start in the same hour.
+New checklist items and text blocks receive the cursor. Update downloads can run in the background, pause and resume. A check mark in the menu indicates a verified download ready to install.
 
 The corresponding AGPLv3 source archive accompanies the APK.
