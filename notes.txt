@@ -1,5 +1,8 @@
-Threadleaf 0.8.1 puts accounts, folders and settings in a left-side drawer. Tap outside to close it. Update and Install buttons show when a release is available or ready.
+Threadleaf 0.8.2
 
-Colorful avatars identify contacts. Messages are grouped by recipient within each account, with the newest at the bottom. Tap the subject list to jump between email chains, or scroll up to load older messages.
+• Gmail and IMAP now show incoming emails as they load. Open a conversation or switch tabs while the spinner runs.
+• Pull down at the top of Emails to refresh. New inbox messages also appear in their conversations.
+• Swipe right to reveal Archive and Delete. Swipe farther and release to move to Trash, or slide back to cancel.
+• Conversation subjects stay pinned until the next subject takes their place. Redundant headings in folders and Notes are gone.
 
 The corresponding AGPLv3 source archive accompanies the APK.
