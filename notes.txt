@@ -1,8 +1,15 @@
-Threadleaf 0.8.2
+Threadleaf 0.9.0
 
-• Gmail and IMAP now show incoming emails as they load. Open a conversation or switch tabs while the spinner runs.
-• Pull down at the top of Emails to refresh. New inbox messages also appear in their conversations.
-• Swipe right to reveal Archive and Delete. Swipe farther and release to move to Trash, or slide back to cancel.
-• Conversation subjects stay pinned until the next subject takes their place. Redundant headings in folders and Notes are gone.
+• Google Sans, shared colors and coordinated transitions bring the three views, menus and editors together.
+• Choose Star Trek under Appearance for a near-black palette with amber, lavender and blue accents.
+• Emails now show the sender, subject and preview on separate lines. Bold text and a dot flag unread conversations. The Emails tab shows the unread count in cached recent mail.
+• Switch between Emails, Calendar and Notes using the compact icon bar.
+• Notes now open in a two-column grid. Switch to a list, sort notes, or tap + to create one. Completed checklist items stay available in the editor.
+• Calendar now scrolls through continuous weeks. Multi-day events span cells and a + button creates an appointment. Tap the month to jump or the numbered calendar icon for today.
+
+• Compose mail with Cc, Bcc, attachments and sender selection. Reply all, forward text, save drafts and check queued messages in the outbox.
+• Local records now migrate to an encrypted SQLCipher database. Images and attachments are encrypted separately.
+• Create a passphrase-protected backup in Settings. Restore pending mail as drafts and reconnect accounts after a move.
+• Mail refresh reuses cached messages. Google Calendar and CalDAV can download just the changes when supported.
 
 The corresponding AGPLv3 source archive accompanies the APK.
