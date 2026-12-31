@@ -1,15 +1,10 @@
-Threadleaf 0.9.0
+Threadleaf 0.9.1
 
-• Google Sans, shared colors and coordinated transitions bring the three views, menus and editors together.
-• Choose Star Trek under Appearance for a near-black palette with amber, lavender and blue accents.
-• Emails now show the sender, subject and preview on separate lines. Bold text and a dot flag unread conversations. The Emails tab shows the unread count in cached recent mail.
-• Switch between Emails, Calendar and Notes using the compact icon bar.
-• Notes now open in a two-column grid. Switch to a list, sort notes, or tap + to create one. Completed checklist items stay available in the editor.
-• Calendar now scrolls through continuous weeks. Multi-day events span cells and a + button creates an appointment. Tap the month to jump or the numbered calendar icon for today.
+• Swipe an email in either direction and release beyond halfway to move one message to Trash. Undo is available for at least six seconds.
+• Real accounts allow editing where the provider permits it. Settings retains an explicit read-only choice.
+• Calendar edits check for conflicting changes. The month and day views share a toolbar and scrolling month headings.
+• Notes and drafts autosave. Recovery history, verified encrypted backups, optional app lock and local device diagnostics are available in Settings.
+• Interrupted sends wait for review. Gmail can confirm delivery from Sent. Check Sent before retrying an uncertain send.
+• Friend verification warns about changed safety numbers. Storage checks limit peer transfers.
 
-• Compose mail with Cc, Bcc, attachments and sender selection. Reply all, forward text, save drafts and check queued messages in the outbox.
-• Local records now migrate to an encrypted SQLCipher database. Images and attachments are encrypted separately.
-• Create a passphrase-protected backup in Settings. Restore pending mail as drafts and reconnect accounts after a move.
-• Mail refresh reuses cached messages. Google Calendar and CalDAV can download just the changes when supported.
-
-The corresponding AGPLv3 source archive accompanies the APK.
+This is a testing release. Export an encrypted backup off-device and keep independent provider backups. Live provider and device testing and independent security review are still pending.
